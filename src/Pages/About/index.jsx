@@ -1,10 +1,10 @@
 import React, { useContext } from "react";
 import { Container } from "./Styles"
 
-export default function Home () {
+export default function About () {
     return (
       <Container>
-        Novo site de CS2 - About
+        Novo site de CS2 - Sobre
       </Container>
     );
 

@@ -1,31 +1,38 @@
 import { useLocation } from 'react-router-dom';
 import {
   HeaderContainer,
-  Logo,
+  ConteinerLogo,
+  LogoLink,
   LogoIcon,
   Nav,
   NavList,
   NavItem,
   NavLink,
-  ActiveIndicator
+  ActiveIndicator,
+  DivButton,
+  Button
 } from './Styles.js';
+import { CSinfologo } from "../../Assets/index.js";
 
 export default function Header() {
   const location = useLocation();
   
   // Lista de abas
   const tabs = [
-    { path: '/', label: 'Home' },
-    { path: '/about', label: 'About' },
-    { path: '/account', label: 'Account' },
+    { path: '/hotnews', label: 'Destaque' },
+    { path: '/community', label: 'Comunidade' },
+    { path: '/marketplace', label: 'Mercado' },
+    { path: '/about', label: 'Sobre' },
   ];
 
   return (
     <HeaderContainer>
-      <Logo to="/">
-        <LogoIcon>CS2</LogoIcon>
-        BlogVG
-      </Logo>
+      <ConteinerLogo>
+        <LogoLink to="/">
+         <LogoIcon src={CSinfologo}/>
+        </LogoLink>
+      </ConteinerLogo>
+      
 
       <Nav>
         <NavList>
@@ -47,6 +54,10 @@ export default function Header() {
           })}
         </NavList>
       </Nav>
+
+      <DivButton>
+        <Button>ENTRAR</Button>
+      </DivButton>
     </HeaderContainer>
   );
 }

@@ -1,0 +1,1 @@
+export {default as CSinfologo} from "./Header/CSinfologo.svg";

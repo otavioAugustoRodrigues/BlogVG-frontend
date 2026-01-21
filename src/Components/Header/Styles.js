@@ -6,31 +6,33 @@ export const HeaderContainer = styled.header`
   justify-content: space-between;
   align-items: center;
   padding: 1.5rem 2rem;
-  background-color: rgba(255, 161, 88, 0.95);
+  background-color: #E6E6E6;
   backdrop-filter: blur(10px);
-  border-bottom: 2px solid #333;
+  border-bottom: 22px solid #D26945;
   position: sticky;
   top: 0;
+  margin: 0;
+  width: 100%;
   z-index: 1000;
+  box-sizing: border-box;
 `;
 
-export const Logo = styled(Link)`
-  font-size: 1.8rem;
-  font-weight: 800;
-  color: #fff;
-  text-decoration: none;
+export const ConteinerLogo = styled.div`
+    width: 12%;
+    height: auto;
+`;
+
+export const LogoLink = styled(Link)`
   display: flex;
   align-items: center;
-  gap: 10px;
-  
-  &:hover {
-    color: #ff4655;
-  }
+  text-decoration: none;
 `;
 
-export const LogoIcon = styled.span`
-  color: #ff4655;
-  font-weight: bold;
+export const LogoIcon = styled.img`
+  height: auto;
+  width: 100%;
+  max-width: 180px;
+  object-fit: contain;
 `;
 
 export const Nav = styled.nav`
@@ -51,18 +53,14 @@ export const NavItem = styled.li`
 `;
 
 export const NavLink = styled(Link)`
-  color: ${props => props.$isActive ? '#ff4655' : '#aaa'};
+  color: ${props => props.$isActive ? '#D26945' : '#aaa'};
   text-decoration: none;
   font-size: 1.1rem;
   font-weight: ${props => props.$isActive ? '600' : '400'};
   padding: 0.5rem 1rem;
   border-radius: 6px;
   transition: all 0.3s ease;
-  
-  &:hover {
-    color: #fff;
-    background-color: rgba(255, 70, 85, 0.1);
-  }
+  text-transform: uppercase;
 `;
 
 export const ActiveIndicator = styled.div`
@@ -72,8 +70,29 @@ export const ActiveIndicator = styled.div`
   transform: translateX(-50%);
   width: 30px;
   height: 3px;
-  background-color: #ff4655;
+  background-color: #D26945;
   border-radius: 2px;
   transition: all 0.3s ease;
 `;
 
+export const DivButton = styled.div`
+    width: 12%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    
+`;
+
+export const Button = styled.button`
+  background: transparent;
+  border: 2px solid #000; 
+  color: #000;
+  padding: 5% 10%;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.2s ease;
+  width: 80px;
+  height: 30px;
+  padding: 0; 
+`;
